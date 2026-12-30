@@ -5,6 +5,6 @@
 **Giảng viên hướng dẫn:** Ths. Nguyễn Thanh Ngọc  
 
 ## Tài liệu & Demo
-- [Báo cáo TKHTN (PDF)](TTCS2_NguyenBaoQuoc_DT070238.pdf)
+- [Báo cáo TKHTN (PDF)](BC_HTN.pdf)
 ## Video Demo
 https://github.com/nbaoquoc05/Breath_ip/issues/1#issue-7382870607
