@@ -7,4 +7,4 @@
 ## Tài liệu & Demo
 - [Báo cáo TKHTN (PDF)](TTCS2_NguyenBaoQuoc_DT070238.pdf)
 ## Video Demo
-https://github.com/nbaoquoc05/Baocao_TTCS2/issues/1#issue-7327155373
+https://github.com/nbaoquoc05/Breath_ip/issues/1#issue-7382870607
